@@ -1,7 +1,10 @@
+[日本語](./README_jp.md)
+
+
 # Federation with the AIE default Keycloak
 AIE does not allow any changes to the in-box Keycloak configuration from a product support perspective.
 However you may want to use AIE SSO for your own applications or services.
-This Keycloak Service Provider Interface (SPI) allows you to connect your Keycloak to the in-box AIE Keycloak without making any changes to the default Keycloak configuration.
+This [Keycloak Service Provider Interface](https://www.keycloak.org/docs/latest/server_development/index.html#_providers) (SPI) allows you to connect your Keycloak to the in-box AIE Keycloak without making any changes to the default Keycloak configuration.
 
 ## Architecture and flows
 ```text
